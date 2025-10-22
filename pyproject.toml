@@ -5,6 +5,9 @@ version = "1.0.2"
 license = {file = "LICENSE"}
 dependencies = []
 
+[tool.setuptools]
+py-modules = []
+
 [project.urls]
 Repository = "https://github.com/kijai/ComfyUI-segment-anything-2"
 #  Used by Comfy Registry https://comfyregistry.org
